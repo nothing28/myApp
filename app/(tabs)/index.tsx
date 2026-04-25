@@ -13,6 +13,9 @@ export default function Index() {
       <Text style={{ fontSize: 20, color: 'black' }}>
         Hello Ashok 🚀
       </Text>
+      <Text style={{ fontSize: 20, color: 'black' }}>
+        Hello Asho 🚀
+      </Text>
     </View>
   );
 }
